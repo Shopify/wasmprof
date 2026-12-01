@@ -107,6 +107,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "cpp_demangle"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9b0fa7b695ebf7023a5af95490233db9d2987c212ce56ec1cf831763f9deaf80"
+dependencies = [
+ "cfg-if",
+]
+
+[[package]]
 name = "cpufeatures"
 version = "0.2.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1222,7 +1231,7 @@ dependencies = [
 name = "wasmprof"
 version = "0.13.0"
 dependencies = [
- "cpp_demangle",
+ "cpp_demangle 0.6.0",
  "libc",
  "rustc-demangle",
  "signal-hook-registry",
@@ -1289,7 +1298,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2de252f4aedfff6c2054ea5bea2454878a931c56e2553c6356b581e5e30a7e4e"
 dependencies = [
  "anyhow",
- "cpp_demangle",
+ "cpp_demangle 0.5.1",
  "cranelift-bforest",
  "cranelift-bitset",
  "cranelift-entity",
