@@ -1,6 +1,6 @@
 # wasmprof
 
-A library that allows to profile code running inside of wasmtime
+A library that allows to profile code running inside of Wasmtime. This only supports running one profile operation at a time and will fail if you try to profile multiple executions concurrently.
 
 ## How to use it
 
