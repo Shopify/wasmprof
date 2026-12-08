@@ -9,7 +9,7 @@ keywords = ["wasm", "wasmtime", "profiler"]
 categories = ["wasm", "development-tools::profiling"]
 
 [dependencies]
-cpp_demangle = "0.5.1"
+cpp_demangle = "0.6.0"
 libc = "0.2.142"
 rustc-demangle = "0.1.23"
 signal-hook-registry = "1.4"
